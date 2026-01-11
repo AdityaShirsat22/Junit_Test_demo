@@ -27,6 +27,6 @@ public class StudentService {
     }
 
     public void delete(Long id){
-        studentRepository.deleteById(id)
+        studentRepository.deleteById(id);
     }
 }
